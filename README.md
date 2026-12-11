@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  Your project description here.
+  Vibecoders deserve more then just a refusal, we make ai submit
 </p>
 
 <p align="center">
