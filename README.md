@@ -1,1 +1,24 @@
-# AMS
+ <p align="center">
+  <img src="./assets/ams-logo.png" width="340" alt="AMS Logo">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/stars/MidnightsAPIstuff2/AMS?style=for-the-badge&color=0969da&label=STARS">
+  <img src="https://img.shields.io/github/forks/MidnightsAPIstuff2/AMS?style=for-the-badge&color=0969da&label=FORKS">
+  <img src="https://img.shields.io/github/issues/MidnightsAPIstuff2/AMS?style=for-the-badge&color=0969da&label=ISSUES">
+  <img src="https://img.shields.io/github/last-commit/MidnightsAPIstuff2/AMS?style=for-the-badge&color=0969da&label=LAST%20COMMIT">
+</p>
+
+<p align="center">
+  <strong>AMS</strong>
+</p>
+
+<p align="center">
+  Your project description here.
+</p>
+
+<p align="center">
+  <a href="https://github.com/MidnightsAPIstuff2/AMS">Repository</a> •
+  <a href="https://github.com/MidnightsAPIstuff2/AMS/issues">Issues</a> •
+  <a href="https://github.com/MidnightsAPIstuff2/AMS/stargazers">Stargazers</a>
+</p>
