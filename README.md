@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="./assets/ams-logo.png" width="340" alt="AMS Logo">
+  <img width="374" height="155" alt="image" src="https://github.com/user-attachments/assets/a4e8d7bf-6764-4964-8dc3-8a15ebd4ac36" />
 </p>
 
 <p align="center">
